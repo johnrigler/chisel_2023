@@ -3,5 +3,6 @@
   "title": "Chisel 2023 archive",
   "defaultIndex": "index/portal.index.json",
   "records": 1,
-  "remoteBaseUrls": []
+  "remoteBaseUrls": [],
+  "year": 2023
 }
